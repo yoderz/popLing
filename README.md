@@ -81,5 +81,5 @@ This plugin is free software; you can redistribute it and/or modify it under the
 
 ## Author
 
-Your Name - your.email@example.com
+Z Yoder (yoderz@gmail.com)
 
